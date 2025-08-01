@@ -5,6 +5,7 @@
   <img alt='logo_design' src='screen_shots/admin_app/cover.jpg'/>
    <br></br>
    <a href='https://play.google.com/store/apps/details?id=najeeb.aslan.wedding_hall_booking_client&pcampaignid=web_share'>
+  
   <h2 align="center">🩸 Blood Donation App</h2>
   <p align="center">
     A modern blood bank app designed to make blood donation and donor search easy and fast, with multi-language support and a great user experience.
@@ -104,7 +105,7 @@ Is an innovative platform for managing blood donation operations. It allows repr
 
 <table>
   <tr>
-    <td><img src="screen_shots/admin_app/splash.jpg" width="100%"/></td>
+    <td><img src="screen_shots/admin_app/spash.jpg" width="100%"/></td>
     <td><img src="screen_shots/admin_app/login.jpg" width="100%"/></td>
     <td><img src="screen_shots/admin_app/home.jpg" width="100%"/></td>
   </tr>
@@ -115,17 +116,17 @@ Is an innovative platform for managing blood donation operations. It allows repr
   </tr>
      <tr>
     <td><img src="screen_shots/admin_app/setting.jpg" width="100%"/></td>
-    <td><img src="screen_shots/admin_app/notifiction.jpg" width="100%"/></td>
+    <td><img src="screen_shots/admin_app/notification.jpg" width="100%"/></td>
     <td><img src="screen_shots/admin_app/add_notifiction.jpg" width="100%"/></td>
   </tr>
     <tr>
     <td><img src="screen_shots/admin_app/accept_volunter.jpg" width="100%"/></td>
     <td><img src="screen_shots/admin_app/searsh.jpg" width="100%"/></td>
-    <td><img src="screen_shots/admin_app/compatibility.jpg" width="100%"/></td>
+    <td><img src="screen_shots/admin_app/compatibilitycompatibility.jpg" width="100%"/></td>
   </tr>
      <tr>
-    <td><img src="screen_shots/admin_app/about.jpg" width="100%"/></td>
     <td><img src="screen_shots/admin_app/benefit.jpg" width="100%"/></td>
+    <td><img src="screen_shots/admin_app/about.jpg" width="100%"/></td>
   </tr>
 </table>
 
@@ -198,7 +199,12 @@ Is an innovative platform for managing blood donation operations. It allows repr
 
 ## 📩 Contact & Credits
 
+<div align="center">
+  <a href='https://play.google.com/store/apps/details?id=com.zaid.mathbah_app'>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" width="150" alt="Download on Google Play">
+  </a>
+</div>
+
 For inquiries or support, please contact zaidmhdi33@gmail.com.
 
 © 2025 Milk Unit Management System. All rights reserved.
-
